@@ -9,3 +9,4 @@
 
 # TriggerEditor \#
 > [BGMPlayer](https://github.com/Buizz/EUD-Editor-3/wiki/BGMPlayer)
+> [전처리기](https://github.com/Buizz/EUD-Editor-3/wiki/%EC%A0%84%EC%B2%98%EB%A6%AC%EA%B8%B0)
