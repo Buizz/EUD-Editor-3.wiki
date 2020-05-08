@@ -2,7 +2,7 @@
 > [Home](https://github.com/Buizz/EUD-Editor-3/wiki)
 
 # 시작하기
-> [기존 버전과의 차이점](https://github.com/Buizz/EUD-Editor-3/wiki/%EC%B4%88%EA%B8%B0-%EC%84%B8%ED%8C%85)
+> [초기세팅](https://github.com/Buizz/EUD-Editor-3/wiki/%EC%B4%88%EA%B8%B0-%EC%84%B8%ED%8C%85)
 
 
 # DateEditor
