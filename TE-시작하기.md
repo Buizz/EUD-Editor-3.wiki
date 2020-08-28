@@ -1,0 +1,1 @@
+EUD Editor3의 TriggerEditor은 EUD Editor2의 TriggerEditor과 많은 부분에서 차이가 납니다.
