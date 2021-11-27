@@ -22,6 +22,10 @@
 # SCArchive
 > [개요](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
 
+> [유저관리](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
+
+> [빌드](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
+
 > [ClassicTrigger](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
 
 > [Script](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
