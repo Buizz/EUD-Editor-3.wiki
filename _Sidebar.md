@@ -22,7 +22,7 @@
 # SCArchive
 > [개요](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
 
-> [유저관리](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
+> [유저관리](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive-%EA%B4%80%EB%A6%AC%EC%9E%90%ED%8E%98%EC%9D%B4%EC%A7%80)
 
 > [빌드](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
 
