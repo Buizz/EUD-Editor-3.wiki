@@ -14,8 +14,14 @@
 
 > [TE TextBaseScripter](https://github.com/Buizz/EUD-Editor-3/wiki/TE-CUI-%EB%A9%94%EB%89%B4%EC%96%BC)
 
-> [SCArchive](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
 
 > [BGMPlayer](https://github.com/Buizz/EUD-Editor-3/wiki/BGMPlayer)
 
 > [전처리기](https://github.com/Buizz/EUD-Editor-3/wiki/%EC%A0%84%EC%B2%98%EB%A6%AC%EA%B8%B0)
+
+# SCArchive
+> [개요](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
+
+> [ClassicTrigger](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
+
+> [Script](https://github.com/Buizz/EUD-Editor-3/wiki/SCArchive)
